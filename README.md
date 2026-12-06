@@ -42,9 +42,9 @@
 - [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - [directions4partners/CCMS](https://github.com/directions4partners/CCMS)
 - [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
-- [Freddy-DK/AlGoCtl](https://github.com/Freddy-DK/AlGoCtl)
 - [microsoft/nav-docker](https://github.com/microsoft/nav-docker)
-- [freddydk/nav-docker](https://github.com/freddydk/nav-docker)
+- [Freddy-DK/AL-Go](https://github.com/Freddy-DK/AL-Go)
+- [Freddy-DK/FkhTest](https://github.com/Freddy-DK/FkhTest)
 <!--END_SECTION:repos-->
 
 ### 🚀 What I've been contributing to lately
