@@ -35,6 +35,7 @@
 ### 📦 Recently Active Repositories
 
 <!--START_SECTION:repos-->
+- [noskillish/bankmcp](https://github.com/noskillish/bankmcp)
 - [Freddy-DK/Fkh](https://github.com/Freddy-DK/Fkh)
 - [JustVugg/colibri](https://github.com/JustVugg/colibri)
 - [directions4partners/Hackathon-EMEA2026](https://github.com/directions4partners/Hackathon-EMEA2026)
@@ -44,12 +45,12 @@
 - [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
 - [microsoft/nav-docker](https://github.com/microsoft/nav-docker)
 - [Freddy-DK/AL-Go](https://github.com/Freddy-DK/AL-Go)
-- [Freddy-DK/FkhTest](https://github.com/Freddy-DK/FkhTest)
 <!--END_SECTION:repos-->
 
 ### 🚀 What I've been contributing to lately
 
 <!--START_SECTION:activity-->
+- 🍴 Forked [noskillish/bankmcp](https://github.com/noskillish/bankmcp)
 - ⬆️ Pushed  commits to `RetiredServices` in [Freddy-DK/Fkh](https://github.com/Freddy-DK/Fkh)
 - ⬆️ Pushed  commits to `main` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - ⭐ Starred [JustVugg/colibri](https://github.com/JustVugg/colibri)
@@ -57,7 +58,6 @@
 - 🐛 closed issue [#4 \[Hackathon Idea\] My project](https://github.com/directions4partners/Hackathon-EMEA2026/issues/4) in [directions4partners/Hackathon-EMEA2026](https://github.com/directions4partners/Hackathon-EMEA2026)
 - 🐛 labeled issue [#4 \[Hackathon Idea\] My project](https://github.com/directions4partners/Hackathon-EMEA2026/issues/4) in [directions4partners/Hackathon-EMEA2026](https://github.com/directions4partners/Hackathon-EMEA2026)
 - 🐛 labeled issue [#4 \[Hackathon Idea\] My project](https://github.com/directions4partners/Hackathon-EMEA2026/issues/4) in [directions4partners/Hackathon-EMEA2026](https://github.com/directions4partners/Hackathon-EMEA2026)
-- ⬆️ Pushed  commits to `main` in [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
 - ⬆️ Pushed  commits to `main` in [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
 - ⬆️ Pushed  commits to `main` in [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
 <!--END_SECTION:activity-->
