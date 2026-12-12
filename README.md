@@ -50,6 +50,8 @@
 ### 🚀 What I've been contributing to lately
 
 <!--START_SECTION:activity-->
+- ⬆️ Pushed  commits to `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
+- 🌿 Created branch `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🔀 opened PR [#19 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🐛 closed issue [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
 - 💬 Commented on [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
@@ -58,8 +60,6 @@
 - 🔀 merged PR [#17 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🔀 opened PR [#17 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🍴 Forked [noskillish/bankmcp](https://github.com/noskillish/bankmcp)
-- ⬆️ Pushed  commits to `RetiredServices` in [Freddy-DK/Fkh](https://github.com/Freddy-DK/Fkh)
-- ⬆️ Pushed  commits to `main` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 <!--END_SECTION:activity-->
 
 
