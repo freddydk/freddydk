@@ -51,6 +51,8 @@
 
 <!--START_SECTION:activity-->
 - ⬆️ Pushed  commits to `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
+- ⬆️ Pushed  commits to `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
+- ⬆️ Pushed  commits to `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🌿 Created branch `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🔀 opened PR [#19 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🐛 closed issue [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
@@ -58,8 +60,6 @@
 - 🐛 opened issue [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
 - 🐛 opened issue [#632 Publish patched Business Central generic images for NemesIIS (CVE-2026-142748)](https://github.com/microsoft/nav-docker/issues/632) in [microsoft/nav-docker](https://github.com/microsoft/nav-docker)
 - 🔀 merged PR [#17 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
-- 🔀 opened PR [#17 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
-- 🍴 Forked [noskillish/bankmcp](https://github.com/noskillish/bankmcp)
 <!--END_SECTION:activity-->
 
 
