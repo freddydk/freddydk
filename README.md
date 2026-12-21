@@ -20,10 +20,10 @@
 ### 🔀 Recent Pull Requests
 
 <!--START_SECTION:prs-->
+- 🟢 open [Include agentic workflows when updating system files from AL-Go or indirect templates](https://github.com/microsoft/AL-Go/pull/2409) — `microsoft/AL-Go`
 - 🟣 merged [AMD acquired Taalas. What if "small" models can do 90% of the work?](https://github.com/Freddy-DK/freddysblog/pull/19) — `Freddy-DK/freddysblog`
 - 🟣 merged [Future of web client](https://github.com/Freddy-DK/freddysblog/pull/17) — `Freddy-DK/freddysblog`
 - 🟢 open [Retired services and SQL 2025 support](https://github.com/Freddy-DK/Fkh/pull/80) — `Freddy-DK/Fkh`
-- 🟢 open [Include agentic workflows when updating system files from AL-Go or indirect templates](https://github.com/microsoft/AL-Go/pull/2409) — `microsoft/AL-Go`
 - 🟢 open [Update message text in HelloWorld.al](https://github.com/Freddy-DK/MultiProjectRepo/pull/1) — `Freddy-DK/MultiProjectRepo`
 - 🟣 merged [Enable AL-Go for GitHub on GitHub Enterprise Cloud with data residency](https://github.com/microsoft/AL-Go/pull/2407) — `microsoft/AL-Go`
 - 🟣 merged [Fixes issue 86](https://github.com/Freddy-DK/Fkh/pull/88) — `Freddy-DK/Fkh`
@@ -35,6 +35,7 @@
 ### 📦 Recently Active Repositories
 
 <!--START_SECTION:repos-->
+- [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 - [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
 - [microsoft/nav-docker](https://github.com/microsoft/nav-docker)
@@ -42,7 +43,6 @@
 - [Freddy-DK/Fkh](https://github.com/Freddy-DK/Fkh)
 - [JustVugg/colibri](https://github.com/JustVugg/colibri)
 - [directions4partners/Hackathon-EMEA2026](https://github.com/directions4partners/Hackathon-EMEA2026)
-- [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 - [directions4partners/CCMS](https://github.com/directions4partners/CCMS)
 - [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
 <!--END_SECTION:repos-->
@@ -50,6 +50,7 @@
 ### 🚀 What I've been contributing to lately
 
 <!--START_SECTION:activity-->
+- 💬 Commented on [#2409 Include agentic workflows when updating system files from AL-Go or indirect templates](https://github.com/microsoft/AL-Go/pull/2409) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 - 🔀 merged PR [#19 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - ⬆️ Pushed  commits to `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - ⬆️ Pushed  commits to `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
@@ -59,7 +60,6 @@
 - 🐛 closed issue [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
 - 💬 Commented on [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
 - 🐛 opened issue [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
-- 🐛 opened issue [#632 Publish patched Business Central generic images for NemesIIS (CVE-2026-142748)](https://github.com/microsoft/nav-docker/issues/632) in [microsoft/nav-docker](https://github.com/microsoft/nav-docker)
 <!--END_SECTION:activity-->
 
 
