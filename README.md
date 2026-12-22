@@ -35,6 +35,7 @@
 ### 📦 Recently Active Repositories
 
 <!--START_SECTION:repos-->
+- [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
 - [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 - [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
@@ -44,12 +45,12 @@
 - [JustVugg/colibri](https://github.com/JustVugg/colibri)
 - [directions4partners/Hackathon-EMEA2026](https://github.com/directions4partners/Hackathon-EMEA2026)
 - [directions4partners/CCMS](https://github.com/directions4partners/CCMS)
-- [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
 <!--END_SECTION:repos-->
 
 ### 🚀 What I've been contributing to lately
 
 <!--START_SECTION:activity-->
+- 🐛 opened issue [#11051 Add bcopensource topic to the repo](https://github.com/aldevtools/BusinessCentral.AL.Runner/issues/11051) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
 - 💬 Commented on [#2409 Include agentic workflows when updating system files from AL-Go or indirect templates](https://github.com/microsoft/AL-Go/pull/2409) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 - 🔀 merged PR [#19 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - ⬆️ Pushed  commits to `blog/amd-taalas-ai-data-center` in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
@@ -59,7 +60,6 @@
 - 🔀 opened PR [#19 ](undefined) in [Freddy-DK/freddysblog](https://github.com/Freddy-DK/freddysblog)
 - 🐛 closed issue [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
 - 💬 Commented on [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
-- 🐛 opened issue [#4252 BcContainerHelper: add a just-in-time NemesIIS safeguard for unpatched generic images](https://github.com/microsoft/navcontainerhelper/issues/4252) in [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper)
 <!--END_SECTION:activity-->
 
 
