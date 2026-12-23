@@ -44,7 +44,7 @@
 - [Freddy-DK/Fkh](https://github.com/Freddy-DK/Fkh)
 - [JustVugg/colibri](https://github.com/JustVugg/colibri)
 - [directions4partners/Hackathon-EMEA2026](https://github.com/directions4partners/Hackathon-EMEA2026)
-- [directions4partners/CCMS](https://github.com/directions4partners/CCMS)
+- [Freddy-DK/MultiProjectRepo](https://github.com/Freddy-DK/MultiProjectRepo)
 <!--END_SECTION:repos-->
 
 ### 🚀 What I've been contributing to lately
