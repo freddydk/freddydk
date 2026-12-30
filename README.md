@@ -50,16 +50,16 @@
 ### 🚀 What I've been contributing to lately
 
 <!--START_SECTION:activity-->
+- 💬 Commented on [#2516 VersioningStrategy 3 doesn't work in Pull Request builds](https://github.com/microsoft/AL-Go/pull/2516) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
+- 💬 Commented on [#2515 Dependency tree gets wrong when two projects built the same app](https://github.com/microsoft/AL-Go/pull/2515) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
+- 💬 Commented on [#2520 Sign on linux](https://github.com/microsoft/AL-Go/pull/2520) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
+- 💬 Commented on [#2520 Sign on linux](https://github.com/microsoft/AL-Go/pull/2520) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 - ⬆️ Pushed  commits to `main` in [Freddy-DK/overridetest](https://github.com/Freddy-DK/overridetest)
 - ⬆️ Pushed  commits to `SignOnLinux` in [Freddy-DK/AL-Go](https://github.com/Freddy-DK/AL-Go)
 - 💬 Commented on [#2520 Sign on linux](https://github.com/microsoft/AL-Go/pull/2520) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 - ⬆️ Pushed  commits to `main` in [Freddy-DK/overridetest](https://github.com/Freddy-DK/overridetest)
 - ⬆️ Pushed  commits to `SignOnLinux` in [Freddy-DK/AL-Go](https://github.com/Freddy-DK/AL-Go)
 - ⬆️ Pushed  commits to `SignOnLinux` in [Freddy-DK/AL-Go](https://github.com/Freddy-DK/AL-Go)
-- 💬 Commented on [#2520 Sign on linux](https://github.com/microsoft/AL-Go/pull/2520) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
-- 🔀 opened PR [#2520 ](undefined) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
-- 🐛 opened issue [#11051 Add bcopensource topic to the repo](https://github.com/aldevtools/BusinessCentral.AL.Runner/issues/11051) in [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner)
-- 💬 Commented on [#2409 Include agentic workflows when updating system files from AL-Go or indirect templates](https://github.com/microsoft/AL-Go/pull/2409) in [microsoft/AL-Go](https://github.com/microsoft/AL-Go)
 <!--END_SECTION:activity-->
 
 
